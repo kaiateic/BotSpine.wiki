@@ -29,4 +29,4 @@ Font 1 is the minimum and 8 is maximum. Row number is the starting row for displ
 
 `DRAWPIXEL <0-127>,<0-63>,<0|1>`  
 
-`drawpixel <x>,<y>,<colour>` function draws a pixel given coordinates x and y and colour. The first parameter `<0-127>` is horizontal position and `<0-63>` is vertical position. Colour 1 means on and 0 means off.  
+`drawpixel <x>,<y>,<colour>` function draws a pixel for given coordinates x and y and colour. The first parameter `<0-127>` is horizontal position and `<0-63>` is vertical position. Colour 1 means on and 0 means off.  
