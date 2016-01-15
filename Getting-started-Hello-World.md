@@ -1,6 +1,6 @@
 ## Writing "Hello World"
 
-BotBasic is installed on all BotSpine boards. All remaining interactions with the board will be from a Console. This is open source, but you can find a precompiled version [here](../blob/master/Console/Blue%20Basic.zip). Currently only an OSX version is available; Windows, iOS and Android versions will be made available in the future. The console program interacts with your BlueBasic device using the bluetooth radio. There's no need to attach any cables to the device when you need to load a new program, reconfigure, or even upgrade the firmware; it all happens wirelessly.
+BotBasic is installed on all BotSpine boards. All interactions with the board from a [Console](Consoles). This is open source, but you can find a precompiled version [here](../blob/master/Console/Blue%20Basic.zip). Currently only an OSX version is available; Windows, iOS and Android versions will be made available in the future. The console program interacts with your BlueBasic device using the bluetooth radio. There's no need to attach any cables to the device when you need to load a new program, reconfigure, or even upgrade the firmware; it all happens wirelessly.
 
 ### Using the Console
 
