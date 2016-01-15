@@ -2,7 +2,7 @@
 
 BotBasic is a BASIC interpreter designed to run on the BotSpine board. It is based on [BlueBasic](https://github.com/aanon4/BlueBasic/wiki). This wiki is a copy of the [BlueBasic](https://github.com/aanon4/BlueBasic/wiki) wiki and will be edited as appropriate and as time permits.
 
-* [Overview](./Blue-Basic:-An-Introduction)
+* [Overview](./BotBasic-An-Introduction)
 * Hardware
  * Blue Basic Petra
  * [Getting started with your own hardware](./Getting-started:-Hello-World)
