@@ -23,14 +23,14 @@ NEW
 
 to erase your previous program from BotSpine's memory. Then type: 
 
-10 OLED "Hello"
-20 DELAY 1000
-30 OLED CLEAR
-40 OLED "World"
-50 DELAY 1000
-60 OLED CLEAR
-70 GOTO 10
-RUN
+    10 OLED "Hello"
+    20 DELAY 1000
+    30 OLED CLEAR
+    40 OLED "World"
+    50 DELAY 1000
+    60 OLED CLEAR
+    70 GOTO 10
+    RUN
 This will display "Hello" for 1 second, then display "World" for 1 second, then "Hello" again, etc.
 
 Programs run on the BotSpine board, not on the phone. So, you can shut off your phone and the above program will keep running.
