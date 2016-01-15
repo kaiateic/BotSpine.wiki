@@ -1,5 +1,3 @@
-## Writing "Hello World"
-
 BotBasic is installed on all BotSpine boards. All interactions with the board is from a [Console](Consoles). The console program interacts with your BlueBasic device using the bluetooth radio. There's no need to attach any cables to the device when you need to load a new program or reconfigure; it all happens wirelessly.
 
 The following instructions are for the Android app. The other consoles are similar.
@@ -24,7 +22,7 @@ Type:
 
 OLED "Hello World" and click [Go]
 
-and "Hello World" will be displayed on the OLED display. Now, **isn't that the easiest "Hello World" on a microprocessor ever?**
+and "Hello World" will be displayed on the OLED display. Now, **isn't that the easiest "Hello World" on a microprocessor - ever?**
 
 To clear the OLED, you can use:
 
