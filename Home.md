@@ -6,9 +6,8 @@ BotBasic is a BASIC interpreter designed to run on the BotSpine board. It is bas
 * Hardware
  * BotBasic is designed to run on the [BotSpine](http://botspine.com/) board.
  * [Consoles](Consoles)
- * [Getting started with your own hardware](./Getting-started:-Hello-World)
 * Basic BASIC
- * Hello World
+ * [Hello World](./Getting-started-Hello-World)
  * [Variables](Variables)
  * [Loops](Loops)
  * [Conditionals](Conditionals)
