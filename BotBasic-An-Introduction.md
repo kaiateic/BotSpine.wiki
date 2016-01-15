@@ -1,6 +1,6 @@
 # Introduction
 
-BotBasic is a BASIC interpreter designed to run on the BotSpine board. It is based on BlueBasic. This wiki is a copy of the BlueBasic wiki and will be edited as appropriate and as time permits.
+BotBasic is a BASIC interpreter designed to run on the BotSpine board. It is based on [BlueBasic](https://github.com/aanon4/BlueBasic/wiki). This wiki is a copy of the [BlueBasic](https://github.com/aanon4/BlueBasic/wiki) wiki and will be edited as appropriate and as time permits. 
 
 # Motivation
 
@@ -13,7 +13,7 @@ BASIC is an easy language to learn, and particular good for direct, on device de
 # Bluetooth and other Hardware
 
 
-BlueBasic provided easy access to the Bluetooth stack and access to all the other hardware the CC254X chips have (e.g. digital I/O, ADCs, interrupts, timers, power management, SPI, UART, USB, etc.) Where possible, these additions follow the conventions popularized by the Arduino platform. So, for example, to enable pin P0(0) for input, you would use the BASIC command "PINMODE P(0) INPUT" which is similar to the Arduino syntax "pinMode(A0, INPUT)". Bluetooth keywords are modeled after the Services and Characteristics used in the Bluetooth LE profile and are design to make it simple to create a service, and connect it to other hardware.
+[BlueBasic](https://github.com/aanon4/BlueBasic/wiki) provided easy access to the Bluetooth stack and access to all the other hardware the CC254X chips have (e.g. digital I/O, ADCs, interrupts, timers, power management, SPI, UART, USB, etc.) These additions follow the conventions popularized by the Arduino platform. So, for example, to enable pin P0(0) for input, you would use the BASIC command "PINMODE P(0) INPUT" which is similar to the Arduino syntax "pinMode(A0, INPUT)". Bluetooth keywords are modeled after the Services and Characteristics used in the Bluetooth LE profile and are design to make it simple to create a service, and connect it to other hardware.
 
 A simple service might look like this:
 
