@@ -4,7 +4,7 @@ The following instructions are for the Android app. The other consoles are simil
 
 ## Power up BotSpine
 
-Connect a ~ 3V power supply to BotSpine. **The maximum voltage BotSpine can tolerate is 3.9V.** If you exceed this voltage, you can fry the board! If the voltage falls below ~2.7V, the OLED display will no longer work and if it falls below 2.2, nothing works.
+Connect a ~ 3V power supply to BotSpine. **The maximum voltage BotSpine can tolerate is 3.9V.** If you exceed this voltage, you can fry the board! If the voltage falls below ~2.7V, the OLED display will no longer work and if it falls below 2.2V, nothing works.
 
 ## Run the App
 
