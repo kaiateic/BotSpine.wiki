@@ -1,6 +1,6 @@
 In the [Getting Started Hello World](./Getting-started-Hello-World) example, we directly told BotSpine to display "Hello World". We didn't write a program.
 
-##A 1 Line Program
+##A One Line Program
 If you type:
 
 10 OLED "Hello World" and hit [Go], nothing happens.
