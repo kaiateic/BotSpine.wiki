@@ -1,6 +1,6 @@
 # BotBasic
 
-BotBasic is a BASIC interpreter designed to run on the BotSpine board. It is based on [BlueBasic](https://github.com/aanon4/BlueBasic/wiki). This wiki is a copy of the [BlueBasic](https://github.com/aanon4/BlueBasic/wiki) wiki and will be edited as appropriate and as time permits. 
+BotBasic is a BASIC interpreter designed to run on the [BotSpine](http://botspine.com/) board. It is based on [BlueBasic](https://github.com/aanon4/BlueBasic/wiki). This wiki is a copy of the [BlueBasic](https://github.com/aanon4/BlueBasic/wiki) wiki and will be edited as appropriate and as time permits. 
 
 [This fork](https://github.com/JBtje/BlueBasic/wiki) of BlueBasic has more detailed documentation. Please refer to it for general BASIC syntax.
 
