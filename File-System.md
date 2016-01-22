@@ -10,5 +10,7 @@
 
 `CLOSE <0-3>`
 
+`FILECLEAR`
+
 ## Description
 
