@@ -1,4 +1,4 @@
-The following table describes how the pin names in BASIC are mapped to those of the CC245X device. All IO pins can be accessed and consume 3 mA current and can be set as output HIGH/LOW or as input PULLUP/PULLDOWN unless exceptions stated in comment column:
+The following table describes how the pin names in BASIC are mapped to those of the CC245X device. All IO pins can be accessed and consume 4 mA current and can be set as output HIGH/LOW or as input PULLUP/PULLDOWN unless exceptions stated in comment column:
 
 | BASIC | SPI0 | SPI1 | SPI2 | SPI3 | SERIAL | CC254X | ADC  | COMMENT | OLED  |
 |-------|------|------|------|------|--------|--------|------|---------|-------|
