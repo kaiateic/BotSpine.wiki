@@ -1,4 +1,4 @@
-The following table describes how the pin names in BASIC are mapped to those of the CC245X device and all IO pins can be accessed and consume 3 mA and can be set as output HIGH/LOW or as input PULLUP/PULLDOWN unless exceptions stated in comment column:
+The following table describes how the pin names in BASIC are mapped to those of the CC245X device. All IO pins can be accessed and consume 3 mA current and can be set as output HIGH/LOW or as input PULLUP/PULLDOWN unless exceptions stated in comment column:
 
 | BASIC | SPI0 | SPI1 | SPI2 | SPI3 | SERIAL | CC254X | ADC  | COMMENT | OLED  |
 |-------|------|------|------|------|--------|--------|------|---------|-------|
@@ -19,9 +19,9 @@ The following table describes how the pin names in BASIC are mapped to those of 
 | P1(4) |      | MISO |      |      | RX     | P1_4   |      |         |       |
 | P1(5) |      | MOSI |      | CLK  | TX     | P1_5   |      |         |       |
 | P1(6) |      |      |      | MOSI |        | P1_6   |      |         |       |
-| P1(7) |      |      |      | MISO |        | P1_7   |      | Invalid |       |
+| P1(7) |      |      |      | MISO |        | P1_7   |      |No access|       |
 | P2(0) |      |      |      |      |        | P2_0   |      |         |       |
 | P2(1) |      |      |      |      |        | P2_1   |      |         |       |
 | P2(2) |      |      |      |      |        | P2_2   |      |         |       |
-| P2(3) |      |      |      |      |        | P2_3   |      | Invalid |       |
-| P2(4) |      |      |      |      |        | P2_4   |      | Invalid |       |
+| P2(3) |      |      |      |      |        | P2_3   |      |No access|       |
+| P2(4) |      |      |      |      |        | P2_4   |      |No access|       |
