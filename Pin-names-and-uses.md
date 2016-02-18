@@ -10,7 +10,7 @@ The following table describes how the pin names in BASIC are mapped to those of 
 | P0(5) | CLK |      | MISO |      |        | P0_5   | ADC5 |         | Reset |
 | P0(6) |     |      |      |      |        | P0_6   | ADC6 |         |       |
 | P0(7) |     |      |      |      |        | P0_7   | ADC7 |         |       |
-| P1(0) |     |      |      |      |        | P1_0   |      | 20 mA   |       |
+| P1(0) |     |      |      |      |        | P1_0   |      | 20 mA gguuyyhyuh  |       |
 |       |     |      |      |      |        |        |      | NO PULL |       |
 | P1(1) |     |      |      |      |        | P1_1   |      | 20 mA   |       |
 |       |     |      |      |      |        |        |      | NO PULL |       |
