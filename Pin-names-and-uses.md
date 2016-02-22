@@ -10,8 +10,7 @@ The following table describes how the pin names in BASIC are mapped to those of 
 | P0(5) | CLK |      | MISO |      |        | P0_5   | ADC5 |         | Reset |
 | P0(6) |     |      |      |      |        | P0_6   | ADC6 |         |       |
 | P0(7) |     |      |      |      |        | P0_7   | ADC7 |         |       |
-| P1(0) |     |      |      |      |        | P1_0   |      | 20 mA   |       |
-|       |     |      |      |      |        |        |      | NO PULL |       |
+| P1(0) |     |      |      |      |        | P1_0   |      | 20 mA NO PULLUP/DOWN   |       |
 | P1(1) |     |      |      |      |        | P1_1   |      | 20 mA NO PULLUP/DOWN  |       |
 | P1(2) |     |      |      |      | CTS    | P1_2   |      |         |       |
 | P1(3) |     | CLK  |      |      | RTS    | P1_3   |      | Can't be used as output |       |
@@ -22,5 +21,3 @@ The following table describes how the pin names in BASIC are mapped to those of 
 | P2(0) |     |      |      |      |        | P2_0   |      |         |       |
 | P2(1) |     |      |      |      |        | P2_1   |      |         |       |
 | P2(2) |     |      |      |      |        | P2_2   |      |         |       |
-| P2(3) |     |      |      |      |        | P2_3   |      |No access|       |
-| P2(4) |     |      |      |      |        | P2_4   |      |No access|       |
