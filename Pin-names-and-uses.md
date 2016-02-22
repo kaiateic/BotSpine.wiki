@@ -17,7 +17,7 @@ The following table describes how the pin names in BASIC are mapped to those of 
 | P1(4) |     | MISO |      |      | RX     | P1_4   |      |         |       |
 | P1(5) |     | MOSI |      | CLK  | TX     | P1_5   |      |         |       |
 | P1(6) |     |      |      | MOSI |        | P1_6   |      |         |       |
-| P1(7) |     |      |      | MISO |        | P1_7   |      |No access|       |
+| P1(7) |     |      |      | MISO |        | P1_7   |      |Top pad on side connector|       |
 | P2(0) |     |      |      |      |        | P2_0   |      |         |       |
 | P2(1) |     |      |      |      |        | P2_1   |      |         |       |
 | P2(2) |     |      |      |      |        | P2_2   |      |         |       |
