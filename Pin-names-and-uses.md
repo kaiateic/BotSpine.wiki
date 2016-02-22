@@ -12,10 +12,9 @@ The following table describes how the pin names in BASIC are mapped to those of 
 | P0(7) |     |      |      |      |        | P0_7   | ADC7 |         |       |
 | P1(0) |     |      |      |      |        | P1_0   |      | 20 mA   |       |
 |       |     |      |      |      |        |        |      | NO PULL |       |
-| P1(1) |     |      |      |      |        | P1_1   |      | 20 mA   |       |
-|       |     |      |      |      |        |        |      | NO PULL |       |
+| P1(1) |     |      |      |      |        | P1_1   |      | 20 mA NO PULLUP/DOWN  |       |
 | P1(2) |     |      |      |      | CTS    | P1_2   |      |         |       |
-| P1(3) |     | CLK  |      |      | RTS    | P1_3   |      | NOT LOW |       |
+| P1(3) |     | CLK  |      |      | RTS    | P1_3   |      | Can't be used as output |       |
 | P1(4) |     | MISO |      |      | RX     | P1_4   |      |         |       |
 | P1(5) |     | MOSI |      | CLK  | TX     | P1_5   |      |         |       |
 | P1(6) |     |      |      | MOSI |        | P1_6   |      |         |       |
