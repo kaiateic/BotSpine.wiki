@@ -10,14 +10,14 @@ The following table describes how the pin names in BASIC are mapped to those of 
 | P0(5) | CLK |      | MISO |      |        | P0_5   | ADC5 |         | Reset |
 | P0(6) |     |      |      |      |        | P0_6   | ADC6 |         |       |
 | P0(7) |     |      |      |      |        | P0_7   | ADC7 |         |       |
-| P1(0) |     |      |      |      |        | P1_0   |      | 20 mA NO PULLUP/DOWN   |       |
-| P1(1) |     |      |      |      |        | P1_1   |      | 20 mA NO PULLUP/DOWN  |       |
+| P1(0) |     |      |      |      |        | P1_0   |      |20 mA NO PULLUP/DOWN|       |
+| P1(1) |     |      |      |      |        | P1_1   |      |20 mA NO PULLUP/DOWN|       |
 | P1(2) |     |      |      |      | CTS    | P1_2   |      |         |       |
-| P1(3) |     | CLK  |      |      | RTS    | P1_3   |      | Can't be used as output |       |
+| P1(3) |     | CLK  |      |      | RTS    | P1_3   |      |Can't be used as output |       |
 | P1(4) |     | MISO |      |      | RX     | P1_4   |      |         |       |
 | P1(5) |     | MOSI |      | CLK  | TX     | P1_5   |      |         |       |
 | P1(6) |     |      |      | MOSI |        | P1_6   |      |         |       |
 | P1(7) |     |      |      | MISO |        | P1_7   |      |Top pad on side connector|       |
 | P2(0) |     |      |      |      |        | P2_0   |      |         |       |
-| P2(1) |     |      |      |      |        | P2_1   |      |         |       |
-| P2(2) |     |      |      |      |        | P2_2   |      |         |       |
+| P2(1) |     |      |      |      |        | P2_1   |      |On program connector|       |
+| P2(2) |     |      |      |      |        | P2_2   |      |On program connector|       |
