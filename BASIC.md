@@ -77,6 +77,8 @@ TIMEOUT
 WAIT
 PULSE
 BATTERY
+PWM
+COUNTER
 ```
 ## Bluetooth
 ```
