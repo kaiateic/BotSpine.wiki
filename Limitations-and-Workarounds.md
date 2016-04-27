@@ -51,3 +51,10 @@ Instead, read the pins first and then do arithmetic on the results:
     1086 G = P0(0)
     1087 Q=Q+T*(G-F) 
 
+4) Other Limitations
+
+BotBasic has limited memory, only 26 global variables etc.
+
+If this is a problem, you can connect 2 BotSpine boards together through serial communication and divide tasks between them. 
+
+Also, remember that the original concept of BotSpine was mainly to run tethered to a phone. So, if you really have to do a computationally intensive task, just tether to a smartphone and let the phone handle it. 
