@@ -24,11 +24,9 @@ OLED "Hello World" and click [Go]
 
 and "Hello World" will be displayed on the OLED display. Now, **isn't that the easiest "Hello World" on a microprocessor - ever?**
 
-To clear the OLED, you can use:
+To clear the OLED, use: OLED OFF
 
-OLED CLEAR
-or
-OLED OFF
+OLED CLEAR clears the OLED buffer but does not update the display
 
 If you type:
 
