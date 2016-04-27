@@ -43,7 +43,7 @@ Don't combine too many tasks on one line of code. For example line 1087 in the f
     6 PINMODE P0(1) INPUT PULLUP 
     1087 Q=Q+T*(P0(0)-P0(1)) 
 
-Instead, read the pins first and then do arithmetic on them:
+Instead, read the pins first and then do arithmetic on the results:
 
     5 PINMODE P0(0) INPUT PULLUP 
     6 PINMODE P0(1) INPUT PULLUP 
