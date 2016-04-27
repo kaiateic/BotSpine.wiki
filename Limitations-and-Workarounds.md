@@ -33,7 +33,7 @@ prints nothing. OLED "Hello" will start calculating the bitmap for "Hello" but t
     15 DELAY 20
     20 OLED clear
 
-This gives the OLED "Hello" command 20 ms to execute before the buffer is cleared and "Hello" will be displayed.
+This gives the OLED "Hello" command 20 ms to execute before the buffer is cleared. "Hello" will be displayed on the OLED.
 
 **The DELAY command is your best friend** in BotBasic. If your program is behaving unexpectedly or drops Bluetooth connection, just put some DELAY lines in and it will fix it 99% of the time.
 
