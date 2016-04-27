@@ -15,6 +15,7 @@ BotBasic is a BASIC interpreter designed to run on the [BotSpine](http://botspin
  * [Loops](Loops)
  * [Conditionals](Conditionals)
  * [Subroutines](Subroutines)
+ * [Limitations and Workarounds](./Limitations-and-Workarounds)
 * [I/O Pins](IO-Pins)
  * [Pin names and uses](Pin-names-and-uses)
  * [Using the WIRE command](Using-the-WIRE-command)
