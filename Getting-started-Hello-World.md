@@ -8,7 +8,7 @@ Connect a ~ 3V power supply to BotSpine. **The maximum voltage BotSpine can tole
 
 ## Run the App
 
-Install and run the [Android app for BotSpine](https://play.google.com/store/apps/details?id=com.ble.eic.botspine&hl=en) on your Android phone.
+Install and run the [Android app for BotSpine](https://play.google.com/store/apps/details?id=com.ble.eic.botspine2&hl=en) on your Android phone.
 
 ## Connect
 
