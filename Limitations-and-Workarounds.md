@@ -1,4 +1,4 @@
-The microprocessor has limitations and performing tasks through an interpreter is very easy for the programmer but is not a very efficient way of using resources. Performance limitations may arise.
+The microprocessor has limitations and performing tasks through an interpreter is very easy for the user but is not a very efficient way of using resources. Performance limitations may arise.
 
 1) Speed
  
