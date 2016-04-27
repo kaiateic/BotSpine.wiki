@@ -20,7 +20,7 @@ Instead, use a dedicated counter:
 
 2) Completing Tasks
 
-In most cases, BotBasic will complete one task, before doing anything else. However, this is not always the case. (If we didn't allow long processes to be interrupted, we would lose Bluetooth connection.). For example:
+In most cases, BotBasic will complete one task, before doing anything else. However, this is not always the case. (If we didn't allow long processes to be interrupted, we would lose Bluetooth connection.) For example:
 
     10 OLED "Hello"
     20 OLED clear
