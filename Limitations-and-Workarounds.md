@@ -37,7 +37,7 @@ This gives the OLED "Hello" command 20 ms to execute before the buffer is cleare
 
 **The DELAY command is your best friend** in BotBasic. If your program is behaving unexpectedly or drops Bluetooth connection, just put some DELAY lines in and it will fix it 99% of the time.
 
-3) Too much on one line
+3) Too Much on One Line
 
 Don't combine too many tasks on one line of code. For example, line 1087 in the following example tries to read the state of 2 pins and do arithmetic on the result, all in one line, and the program throws an error.
 
