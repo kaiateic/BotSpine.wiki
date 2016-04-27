@@ -1,6 +1,6 @@
 The microprocessor has limitations and performing tasks through an interpreter is very easy for the programmer but is not a very efficient way of using resources. Performance limitations may arise.
 
-1) Speed: If we try to count pulses using the following code you will start losing pulses above ~ 200 Hz.
+1) Speed: If we try to count pulses using the following code we will start losing pulses above ~ 200 Hz.
 
     1120 M = 0   // initialize pulse counter
     1130 interrupt attach P0(6) rising gosub 1500  // start pulse counting
