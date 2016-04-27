@@ -39,7 +39,7 @@ This gives the OLED "Hello" command 20 ms to execute before the buffer is cleare
 
 3) Too much on one line
 
-Don't combine too many tasks on one line of code. For example line 1087 in the following example tries to read the state of 2 pins and do arithmetic on the result, all in one line, and the program crashes.
+Don't combine too many tasks on one line of code. For example, line 1087 in the following example tries to read the state of 2 pins and do arithmetic on the result, all in one line, and the program throws an error.
 
     5 PINMODE P0(0) INPUT PULLUP 
     6 PINMODE P0(1) INPUT PULLUP 
