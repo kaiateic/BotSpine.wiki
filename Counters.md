@@ -4,10 +4,9 @@
 
 
 # Description  
-Counters implements fast counting interrupts. Using `INTERRUPT` command, counter works accurately up to 30 kHz and even higher frequency on OLED or phone application UI display.  
-
+Counters count rising pulses, tested to 30 kHz.
 
 There are two counters available for BotSpine, `COUNTER 0` and `COUNTER 1`. They are set up to two fixed pins. Counter#0 is set up to P0(6) and Counter#1 is set up to P1(2). 
 
 
-Counters star counting as soon as enabling the counters and stop counting once they are disabled. `CLEAR` resets the values of counts to zero, but not the settings. Counts value can be read in variables. 
+Counters start counting as soon as enabling the counters and stop counting once they are disabled. `CLEAR` resets the values of counts to zero and re-starts the count. Counts value can be read in variables. 
