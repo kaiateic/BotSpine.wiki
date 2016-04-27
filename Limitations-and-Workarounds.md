@@ -12,7 +12,7 @@ If we try to count pulses using the following code we will start losing pulses a
     1500 M = M + 1   //increment pulse counter
     1510 RETURN 
 
-Instead, use a dedicated counter:
+Instead, use a dedicated [counter](Counters):
 
     1120 M = 0
     1130 COUNTER 0 ENABLE
