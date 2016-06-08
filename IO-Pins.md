@@ -72,4 +72,4 @@ The resolution of the conversion can be changed as follows:
 
 `ANALOG RESOLUTION, 10`
 
-The following resolutions are available: 8 bit, 10 bit, 12 bit and 14 bit. Note that the CC254X returns a signed value for all ADC conversions. For the default, 14 bit, resolution the pin will return a value between 0 and 8191.
+The following resolutions are available: 8 bit, 10 bit, 12 bit and 14 bit. Note that the CC254X returns a signed value for all ADC conversions. For the default, 14 bit resolution, the pin will return a value between 0 and 8191. 8191 corresponds to 1.24V, for the internal reference voltage, and to the external reference voltage (maximum Vdd [supply voltage]), when the external reference is enabled.
