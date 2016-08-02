@@ -4,10 +4,10 @@ The following table describes how the pin names in BASIC are mapped to those of 
 |-------|-----|------|------|------|--------|--------|------|---------|-------|-------|-------|
 | P0(0) |     |      |      |      |        | P0_0   | ADC0 |         |       |       |       |
 | P0(1) |     |      |      |      |        | P0_1   | ADC1 |         |       |       |       |
-| P0(2) | MISO|      |      |      |        | P0_2   | ADC2 |         | D/C   |       |       |
+| P0(2) | MISO|      |      |      |        | P0_2   | ADC2 |         |       |       |       |
 | P0(3) | MOSI|      | CLK  |      |        | P0_3   | ADC3 |         | CLK   |       |       |
 | P0(4) |     |      | MOSI |      |        | P0_4   | ADC4 |         | Data  |       |       |
-| P0(5) | CLK |      | MISO |      |        | P0_5   | ADC5 |         | Reset |       |       |
+| P0(5) | CLK |      | MISO |      |        | P0_5   | ADC5 |         |       |       |       |
 | P0(6) |     |      |      |      |        | P0_6   | ADC6 |         |       |       |       |
 | P0(7) |     |      |      |      |        | P0_7   | ADC7 |         |       |       |       |
 | P1(0) |     |      |      |      |        | P1_0   |      |20 mA NO PULLUP/DOWN|       |  PWM  | BUZZER|
@@ -19,5 +19,5 @@ The following table describes how the pin names in BASIC are mapped to those of 
 | P1(6) |     |      |      | MOSI |        | P1_6   |      |         |       |  PWM  |       |
 | P1(7) |     |      |      | MISO |        | P1_7   |      |Top pad on side connector|       |  PWM  |       |
 | P2(0) |     |      |      |      |        | P2_0   |      |         |       |  PWM  |       |
-| P2(1) |     |      |      |      |        | P2_1   |      |On program connector|       |       |       |
-| P2(2) |     |      |      |      |        | P2_2   |      |On program connector|       |       |       |
+| P2(1) |     |      |      |      |        | P2_1   |      |On program connector| Reset |       |       |
+| P2(2) |     |      |      |      |        | P2_2   |      |On program connector| D/C   |       |       |
