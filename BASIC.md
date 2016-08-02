@@ -44,6 +44,7 @@ CONFIG
 ABS
 LEN
 RND
+PASSWORD
 ```
 ## Timers, interrupts and I/O
 ```
@@ -79,6 +80,7 @@ PULSE
 BATTERY
 PWM
 COUNTER
+BUZZER
 ```
 ## Bluetooth
 ```
