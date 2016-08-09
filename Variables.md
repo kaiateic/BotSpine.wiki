@@ -4,7 +4,7 @@
 <variable> = <expression>
 ```
 ```
-DIM <variable>(<expression>)
+DIM <variable>(<expression>) [RESET]
 <variable>(<expression>) = <expression>
 <variable> = <expression>,<expression>,...
 ```
@@ -35,7 +35,11 @@ Blue Basic also supports arrays. An array overrides the use of an integer variab
 
 DIM A(10)
 
-An array named "A" is defined to hold 10 byte elements. These have indexes between 0 and 9. Each element is accessed using its index, written in parenthesis after the array name.
+An array named "A" is defined to hold 10 byte elements. These have indexes between 0 and 9. Each element is accessed using its index, written in parenthesis after the array name.    
+
+DIM A(5) RESET
+
+The first five elements of array "A" is reset to zero. The number of reset elements can only equal to or less than the defined array size. 
 
 ```
 PRINT A(0)
